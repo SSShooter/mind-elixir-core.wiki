@@ -16,3 +16,9 @@ const data = MindElixir.new('new topic')
 // or the data return from `.getAllData()`
 mind.init(data) // <--- HERE
 ```
+
+## 2.0.0
+
+Remove Node menu from mind-elixir-core.
+
+Remove `updateNodeTags`, `updateNodeIcons`, `updateNodeHyperLink`. Use `updateNodeStyle` instead.
