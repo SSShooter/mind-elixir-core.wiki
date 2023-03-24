@@ -1,0 +1,18 @@
+## 1.0.0
+
+Data should be passed to init(), not options.
+
+```javascript
+import MindElixir, { E } from 'mind-elixir'
+import example from 'mind-elixir/dist/example1'
+
+let mind = new MindElixir(options)
+
+mind.install(plugin) // install your plugin
+
+// create new map data
+const data = MindElixir.new('new topic')
+// or `example`
+// or the data return from `.getAllData()`
+mind.init(data) // <--- HERE
+```
