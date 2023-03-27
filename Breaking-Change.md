@@ -22,3 +22,11 @@ mind.init(data) // <--- HERE
 Remove Node menu from mind-elixir-core.
 
 Remove `updateNodeTags`, `updateNodeIcons`, `updateNodeHyperLink`. Use `updateNodeStyle` instead.
+
+Options changes:
+
+```
+primaryLinkStyle => mainLinkStyle
+primaryNodeVerticalGap => mainNodeVerticalGap 
+primaryNodeHorizontalGap => mainNodeHorizontalGap
+```
