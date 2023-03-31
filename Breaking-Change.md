@@ -30,3 +30,11 @@ primaryLinkStyle => mainLinkStyle
 primaryNodeVerticalGap => mainNodeVerticalGap 
 primaryNodeHorizontalGap => mainNodeHorizontalGap
 ```
+
+Rename custom tags:
+
+- `grp` -> `me-wrapper`
+- `t` -> `me-parent`
+- `children` -> `me-children`
+- `tpc` -> `me-tpc`
+- etc.
