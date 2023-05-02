@@ -38,3 +38,7 @@ Rename custom tags:
 - `children` -> `me-children`
 - `tpc` -> `me-tpc`
 - etc.
+
+Rename methods:
+
+- `getAllData` -> `getData`
