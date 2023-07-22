@@ -42,3 +42,12 @@ Rename custom tags:
 Rename methods:
 
 - `getAllData` -> `getData`
+
+## 3.0.0
+
+Options removed:
+
+```
+mainNodeVerticalGap: 15, // default 25
+mainNodeHorizontalGap: 15, // default 65
+```
