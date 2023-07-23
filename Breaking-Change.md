@@ -51,3 +51,5 @@ Options removed:
 mainNodeVerticalGap: 15, // default 25
 mainNodeHorizontalGap: 15, // default 65
 ```
+
+Instead, you can just adjust css style of `.map-container me-main > me-wrapper`.
