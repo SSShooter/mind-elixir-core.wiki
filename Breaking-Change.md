@@ -53,3 +53,5 @@ mainNodeHorizontalGap: 15, // default 65
 ```
 
 Instead, you can just adjust css style of `.map-container me-main > me-wrapper`.
+
+Use `MindElixir.E` instead of `import { E } from 'mind-elixir'`
