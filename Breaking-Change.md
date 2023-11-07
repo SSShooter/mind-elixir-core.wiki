@@ -55,3 +55,21 @@ mainNodeHorizontalGap: 15, // default 65
 Instead, you can just adjust css style of `.map-container me-main > me-wrapper`.
 
 Use `MindElixir.E` instead of `import { E } from 'mind-elixir'`
+
+## 4.0.0
+
+Data Migration:
+
+```javascript
+db.maps.find({}).forEach((doc) => {
+  if (doc.content.linkData) {
+    doc.content.arrows = []
+    for (let key in doc.content.linkData) {
+      const item = doc.content.linkData[key]
+      doc.content.arrows.push(item)
+    }
+    delete doc.content.linkData
+    db.maps.updateOne({ _id: doc._id }, { $set: { content: doc.content } })
+  }
+})
+```
