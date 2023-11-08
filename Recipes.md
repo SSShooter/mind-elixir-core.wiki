@@ -1,7 +1,7 @@
 ## Main Branch Generation Function Example
 
 ```ts
-function generateMainLine({ x1, y1, x2, y2 }: MainLineParams) {
+function generateMainBranch({ x1, y1, x2, y2 }: MainLineParams) {
   const root = this.map.querySelector('me-root') as HTMLElement
   if (this.direction === SIDE) {
     if (direction === 'lhs') {
@@ -17,7 +17,7 @@ function generateMainLine({ x1, y1, x2, y2 }: MainLineParams) {
 ## Sub Branch Generation Function Example
 
 ```ts
-function generateSubLine({ pT, pL, pW, pH, cT, cL, cW, cH, direction, isFirst }: SubLineParams) {
+function generateSubBranch({ pT, pL, pW, pH, cT, cL, cW, cH, direction, isFirst }: SubLineParams) {
   const GAP = 30
   const TURNPOINT_R = 8
   let y1: number
