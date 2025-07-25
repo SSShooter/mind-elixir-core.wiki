@@ -78,3 +78,18 @@ API updates:
 
 - [v3](https://github.com/SSShooter/mind-elixir-core/blob/fcbc560035bf42091afd7137c20888b43613932b/api/mind-elixir.api.md)
 - [v4](https://github.com/SSShooter/mind-elixir-core/blob/91b5a44a0fa7b3df1b0334302300ea086450d2b9/api/mind-elixir.api.md)
+
+## 5.0.0
+
+- Move scroll-based movement to transition-based movement
+- `Summary.text` -> `Summary.label`
+- Remove `getDataMd()`
+- MindElixir.dragMoveHelper -> instance.dragMoveHelper
+- Remove `unselectNode()`
+- Remove `selectNode` event, use `selectNodes` event instead
+- Remove `removeNode()`
+- `node.style.fontSize`: use string instead of number which means you should add `px` to the end
+- Use `instance.findEl` instead of `MindElixir.E` to get a node element
+- CSS file is separated from JS file, you need to import it manually
+  - If using a bundler with CSS support: `import "mind-elixir/style.css";`
+  - If using a CDN you can add to your CSS file: `@import "https://cdn.jsdelivr.net/npm/mind-elixir@^5.0.0/dist/style.css";`
